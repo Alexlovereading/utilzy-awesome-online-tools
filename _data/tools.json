@@ -4426,6 +4426,14 @@
     "featured": false
   },
   {
+    "name": "SpinWheelSocial",
+    "url": "https://spinwheelsocial.com/",
+    "description": "Spin a 3D random picker wheel using Web Crypto rejection sampling, weighted entries, classroom projector mode, OBS transparency, and SHA-256 draw receipts.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
