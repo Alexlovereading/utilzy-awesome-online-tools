@@ -1107,6 +1107,14 @@
     "featured": false
   },
   {
+    "name": "AllAITools.app",
+    "url": "https://allaitools.app/",
+    "description": "Browse 107 source-verified AI tools across 18 categories, compare pricing tiers side by side, and export custom browser-local AI stacks to Markdown.",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
