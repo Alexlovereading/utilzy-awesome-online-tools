@@ -5040,5 +5040,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Smartest Country Games",
+    "url": "https://smartestcountrygames.com/",
+    "description": "Free browser 1v1 world trivia quiz covering flags, world capitals, geography, history, science, and mental math with 10-second timed rounds and Elo-weighted country standings.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
