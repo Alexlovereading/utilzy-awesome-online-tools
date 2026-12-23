@@ -5040,5 +5040,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Numble (Play Dle Games)",
+    "url": "https://playdlegames.com/play/numble",
+    "description": "Free browser 4-digit logic deduction puzzle (0000-9999 in 5 guesses with color feedback), unlimited practice mode, and signed friend challenge links with zero login.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
