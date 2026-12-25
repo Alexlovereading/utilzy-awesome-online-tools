@@ -5664,5 +5664,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "SpinWheelSocial",
+    "url": "https://spinwheelsocial.com/",
+    "description": "Free 3D random wheel spinner powered by browser-native Web Crypto CSPRNG, procedural Web Audio ratchet sound, short-link sharing, winner posters, and zero-cookie privacy.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
