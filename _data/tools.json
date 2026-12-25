@@ -5664,5 +5664,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "KaomojiCopy",
+    "url": "https://kaomojicopy.org/",
+    "description": "Free, zero-cookie library of 1,782 copy-in-one-tap Japanese kaomoji, Unicode symbols, Emoji 15.0 hearts, text dividers, and invisible blank characters with a 7-slot Kaomoji Maker.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
