@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "name": "UPI QR Generator",
+    "url": "https://noor-infotech.github.io/upi-qr-generator/",
+    "description": "Generate UPI QR codes and payment links in your browser with PNG download, WhatsApp share and printable counter poster, no sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
