@@ -219,6 +219,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Refinance Break-Even Calculator](https://z-ax.com/loancalc/refinance-break-even-calculator/) — Compares current and new loan payments from balance, rates, terms and closing costs, showing monthly saving, total interest change and break-even month. _Free_
 - [LendMath](https://home.saoo.me/) — Free mortgage, loan, credit card and currency calculators with amortization schedules and payoff comparisons, in English and Chinese, no sign-up required. _Free_
 - [ezyupi UPI QR Code Generator](https://ezyupi.com/) — Turns a UPI ID into a printable payment QR code in the browser, with optional fixed amount and note, for small shops in India. _Free_
+- [UPI QR Generator](https://noor-infotech.github.io/upi-qr-generator/) — Generate UPI QR codes and payment links in your browser with PNG download, WhatsApp share and printable counter poster, no sign-up. _Free_
 
 ### Developer Tools
 
